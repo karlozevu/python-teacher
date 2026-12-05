@@ -9,11 +9,16 @@
 
 ## 下载
 
-| 文件 | 说明 |
-|---|---|
-| Python学习助手_Cpp版.zip | 最新版，原生 C++ 单文件绿色版，解压即用（推荐） |
+编译好的程序请到本仓库 **[Releases](../../releases)** 页面下载：
 
-解压后双击 Python学习助手_Cpp.exe 即可运行。不需要安装 Python，不需要联网。
+| 版本 | 说明 |
+|---|---|
+| **最新版（C++ 重构版）** | 原生 C++ 单文件绿色版，解压即用，推荐 |
+| 旧版（Python 版） | 历史版本，供需要的用户下载 |
+
+解压后双击 exe 即可运行。不需要安装 Python，不需要联网。
+
+> 本仓库只存放源码；打包好的程序统一放在 Releases。
 
 ## 功能
 
@@ -42,7 +47,7 @@ cd cpp
 build.bat
 ```
 
-需 MinGW-w64 / w64devkit（提供 g++ 与 windres）。生成的 Python学习助手_Cpp.exe 输出到上级目录。详细说明见压缩包内的 cpp/README.md。
+需 MinGW-w64 / w64devkit（提供 g++ 与 windres）。生成的 Python学习助手_Cpp.exe 输出到上级目录。详细说明见 cpp/README.md。
 
 ## 进度文件
 
